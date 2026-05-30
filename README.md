@@ -1,4 +1,4 @@
-# calculus_for_ai
+# CALCULUS FOR AI
 
 **The calculus underpinning modern machine learning — built from scratch in pure NumPy, then connected to the model that depends on it.**
 
